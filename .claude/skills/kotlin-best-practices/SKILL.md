@@ -1,20 +1,6 @@
 ---
 name: kotlin-best-practices
-description: >-
-  Engineering standard for writing AND reviewing idiomatic, correct, maintainable
-  Kotlin — apps, scripts, and especially published libraries and Kotlin
-  Multiplatform (KMP) modules. Use whenever writing or reviewing/improving Kotlin:
-  coroutines and Flow, cancellation and structured concurrency,
-  kotlinx.serialization wire contracts, error handling and retry/resilience,
-  performance, public-API binary compatibility (explicitApi, ABI, deprecation),
-  KMP source sets and expect/actual, and Maven Central / iOS publishing. Trigger
-  even without the words "best practice": "review this Kotlin/KMP code", "is this
-  idiomatic", "will this break binary compat", "fix this coroutine/Flow/serializer",
-  or a Kotlin/KMP PR review. Rules are tiered: core for all Kotlin; library,
-  multiplatform, and publishing rules for published or multiplatform modules. NOT
-  for: Java-to-Kotlin conversion, AGP or CocoaPods-to-SwiftPM migrations,
-  JPA/Hibernate entity mapping, Jetpack Compose UI, or trivial syntax questions —
-  dedicated skills own those.
+description: "Use for Kotlin implementation or review, including KMP, coroutines, APIs and publishing."
 ---
 
 # Kotlin Engineering Best Practices

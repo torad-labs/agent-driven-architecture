@@ -1,6 +1,6 @@
 ---
 name: kotlin-tooling-cocoapods-spm-migration
-description: Migrate KMP projects from CocoaPods (kotlin("native.cocoapods")) to Swift Package Manager (swiftPMDependencies DSL) — replaces pod() with swiftPackage(), transforms cocoapods.* imports to swiftPMImport.*, and reconfigures the Xcode project.
+description: "Move KMP and iOS dependencies from CocoaPods to Swift Package Manager."
 license: Apache-2.0
 metadata:
   author: JetBrains

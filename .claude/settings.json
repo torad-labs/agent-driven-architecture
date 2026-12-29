@@ -6,7 +6,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "/home/marcos/Documents/dev/opensource/agent-driven-architecture/repo/.claude/hooks/orchestrator/pretooluse.py",
+            "command": "/home/marcos/Documents/dev/projects/agent-driven-architecture/repo/.claude/hooks/orchestrator/pretooluse.py",
             "timeout": 10
           }
         ]
@@ -18,7 +18,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "/home/marcos/Documents/dev/opensource/agent-driven-architecture/repo/.claude/hooks/orchestrator/posttooluse.py",
+            "command": "/home/marcos/Documents/dev/projects/agent-driven-architecture/repo/.claude/hooks/orchestrator/posttooluse.py",
             "timeout": 10
           }
         ]
@@ -30,7 +30,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "/home/marcos/Documents/dev/opensource/agent-driven-architecture/repo/.claude/hooks/orchestrator/stop.py",
+            "command": "/home/marcos/Documents/dev/projects/agent-driven-architecture/repo/.claude/hooks/orchestrator/stop.py",
             "timeout": 10
           }
         ]
@@ -42,7 +42,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "/home/marcos/Documents/dev/opensource/agent-driven-architecture/repo/.claude/hooks/orchestrator/sessionstart.py",
+            "command": "/home/marcos/Documents/dev/projects/agent-driven-architecture/repo/.claude/hooks/orchestrator/sessionstart.py",
             "timeout": 10
           }
         ]
@@ -54,7 +54,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "/home/marcos/Documents/dev/opensource/agent-driven-architecture/repo/.claude/hooks/orchestrator/userpromptsubmit.py",
+            "command": "/home/marcos/Documents/dev/projects/agent-driven-architecture/repo/.claude/hooks/orchestrator/userpromptsubmit.py",
             "timeout": 10
           }
         ]
